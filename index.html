@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="cont">
+      <div class="bienvenida">
+        <h1>Calculadora Básica</h1>
+        <p class="text">
+          Bienvenido(a) a esta calculadora creada con HTML, CSS y JavaScript.
+        </p>
+        <p>Para iniciar porfavor presiona el siguiente botón</p>
+        <button id="btn"><strong>Abrir Calculadora</strong></button>
+      </div>
+
+      <div class="calculadora" id="calculadora">
+        <h2>Calculadora Básica</h2>
+        <input type="text" id="pantalla" readonly />
+        <button id="borrar">C</button>
+        <div class="botones">
+          <button data-valor="7">7</button>
+          <button data-valor="8">8</button>
+          <button data-valor="9">9</button>
+          <button data-valor="*" class="operador">*</button>
+          <button data-valor="4">4</button>
+          <button data-valor="5">5</button>
+          <button data-valor="6">6</button>
+          <button data-valor="/" class="operador">/</button>
+          <button data-valor="1">1</button>
+          <button data-valor="2">2</button>
+          <button data-valor="3">3</button>
+          <button data-valor="-" class="operador">-</button>
+          <button data-valor="0">0</button>
+          <button data-valor=".">.</button>
+          <button id="igual" class="igual">=</button>
+          <button data-valor="+" class="operador">+</button>
+      </div>
+    </div>
+  </body>
+        <script src="js/script.js"></script>
+</html>
